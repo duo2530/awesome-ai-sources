@@ -47,16 +47,16 @@
 
 ## 关键摘要的原文依据
 
-| 关键摘要 | 性质 | 原文依据 | 本库判断与证据缺口 |
-|---|---|---|---|
-| 采纳新工具通常要经过低效期、够用期、改变工作流三个阶段 | 作者个人经验陈述 | 正文开头，搜索 `three phases` | 是作者对多种工具采纳经历的归纳，没有研究数据；不能当作团队推行 AI 的路线图 |
-| 聊天界面不适合真实编码，必须用 Agent | 作者经验断言 | Step 1，搜索 `To find value, you` | 作者区分了“日常聊天有用”和“编码低效”，但证据是他自己的项目经历与一次成功复刻 |
-| 给 Agent 验证手段，它多数时候能自己修错 | 作者经验规则 | Step 2 第 3 条，搜索 `If you give an agent a way to verify its work` | 与 R0004、R0017 的“让 Agent 自行验证”方向一致；但“more often than not”没有给出失败率或反例 |
-| 发现错误后工程化，使其不再犯，就是 harness engineering | 作者本人提出的概念 | Step 5，搜索 `I've grown to calling this` | 一手定义，比 R0001 的转述更谨慎：作者紧接着说 `I don't need to invent any new terms here`，并未主张这是成熟范式 |
-| 两类手段：改 AGENTS.md 与写程序化工具 | 作者做法 + 可核验案例 | Step 5 两种形式，含 Ghostty 的 `AGENTS.md` 固定链接 | Ghostty 文件可点开核对，但“几乎完全解决了所有问题”是作者自述，没有前后对照 |
-| 关闭 Agent 通知，由人控制打断时机 | 作者操作建议 | Step 4，搜索 `turn off agent desktop notifications` | 理由（上下文切换昂贵）成立，但缺少实测；对必须实时响应的岗位未必适用 |
-| 不并行跑多个 Agent，常驻率仅 10–20% | 作者现状自述 | Step 6，搜索 `10 to 20%`；`currently don't really want to` | 与“多 Agent 协作”流行建议形成真实分歧；属个人偏好与工作方式，不是对多 Agent 效果的否定 |
-| 允许 Agent 分诊但不允许它回复 | 作者边界设定 | Step 3，搜索 `I would NOT allow agents to respond` | 对外动作的人为闸门，和 R0001 案例中的“外发消息硬护栏”形成同向证据；仍是单点经验 |
+| 关键摘要 | 性质 | 原文依据 |
+|---|---|---|
+| 采纳新工具通常要经过低效期、够用期、改变工作流三个阶段 | 作者个人经验陈述 | 正文开头，搜索 `three phases` |
+| 聊天界面不适合真实编码，必须用 Agent | 作者经验断言 | Step 1，搜索 `To find value, you` |
+| 给 Agent 验证手段，它多数时候能自己修错 | 作者经验规则 | Step 2 第 3 条，搜索 `If you give an agent a way to verify its work` |
+| 发现错误后工程化，使其不再犯，就是 harness engineering | 作者本人提出的概念 | Step 5，搜索 `I've grown to calling this` |
+| 两类手段：改 AGENTS.md 与写程序化工具 | 作者做法 + 可核验案例 | Step 5 两种形式，含 Ghostty 的 `AGENTS.md` 固定链接 |
+| 关闭 Agent 通知，由人控制打断时机 | 作者操作建议 | Step 4，搜索 `turn off agent desktop notifications` |
+| 不并行跑多个 Agent，常驻率仅 10–20% | 作者现状自述 | Step 6，搜索 `10 to 20%`；`currently don't really want to` |
+| 允许 Agent 分诊但不允许它回复 | 作者边界设定 | Step 3，搜索 `I would NOT allow agents to respond` |
 
 ## 标签与相关问题
 

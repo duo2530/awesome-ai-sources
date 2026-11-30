@@ -54,15 +54,15 @@
 
 ## 关键结论的依据
 
-| 关键结论 | 性质 | 固定版本依据 | 本库判断与证据缺口 |
-|---|---|---|---|
-| LoopX 不执行模型，只保存跨会话的工作状态 | 项目自述 | [README.md](https://github.com/loopx-project/loopx/blob/c5ff8fdc32b6a6b806cf91f4c0154d912a381e8e/README.md) Why LoopX、Current Status | 与 R0001 铁律三“状态写文件”同向；但状态层的实际边界要看 `docs/architecture.md`，本轮未读 |
-| 把常驻 Agent 拆成 Event Inbox、Timers、Memory、Permissions、Outbox 五类 | 项目自述，借用 Anthropic 的分类 | README Building 24/7 Always-On Agents 一节 | 分类来自引用文章，LoopX 声称打包成开放控制层；引用关系不等于实现等价 |
-| LHTB 46 任务均分 0.4948，比 Plain Codex 高 17.3% | 项目自测 | README Evidence 表与脚注 | 作者自己写明：单次有效试验、部分替换试验预算更长、**不是等预算效率结论，也不是因果估计**；本库未复现 |
-| 更严格的通过率并未随之提高 | 项目自测 | README：严格解 7/46（15.2%），与 Plain Codex 持平 | 均分增益包含部分完成度，不等于更多任务被真正解决 |
-| “更多自我验证”未必带来更高分 | 项目自测（SWE-Marathon） | README Exploratory Benchmark Studies | 少见的反向发现，值得单独读方法与任务选择；不足以推翻验证手段的价值 |
-| 基础使用统计默认开启 | 项目自述 | README First-Run Feedback 一节 | 可按设置或 `LOOPX_USAGE_PING=0` 关闭；企业评估应先确认，本轮未验证实际行为 |
-| 不是自主生产控制器，发布与生产写入仍需人 | 项目声明（限制） | README Current Status、Advanced 折叠段 | 与 R0026 的研究原型声明态度一致；具体 gate 是否强制，需审代码与配置 |
+| 关键结论 | 性质 | 固定版本依据 |
+|---|---|---|
+| LoopX 不执行模型，只保存跨会话的工作状态 | 项目自述 | [README.md](https://github.com/loopx-project/loopx/blob/c5ff8fdc32b6a6b806cf91f4c0154d912a381e8e/README.md) Why LoopX、Current Status |
+| 把常驻 Agent 拆成 Event Inbox、Timers、Memory、Permissions、Outbox 五类 | 项目自述，借用 Anthropic 的分类 | README Building 24/7 Always-On Agents 一节 |
+| LHTB 46 任务均分 0.4948，比 Plain Codex 高 17.3% | 项目自测 | README Evidence 表与脚注 |
+| 更严格的通过率并未随之提高 | 项目自测 | README：严格解 7/46（15.2%），与 Plain Codex 持平 |
+| “更多自我验证”未必带来更高分 | 项目自测（SWE-Marathon） | README Exploratory Benchmark Studies |
+| 基础使用统计默认开启 | 项目自述 | README First-Run Feedback 一节 |
+| 不是自主生产控制器，发布与生产写入仍需人 | 项目声明（限制） | README Current Status、Advanced 折叠段 |
 
 ## 标签与相关问题
 

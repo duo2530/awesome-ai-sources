@@ -70,14 +70,14 @@
 
 ## 关键结论的依据
 
-| 关键结论 | 性质 | 固定版本依据 | 本库判断与证据缺口 |
-|---|---|---|---|
-| 研究原型不是正式产品，公开版也不完全等于内部系统 | 项目自述 | [README.md](https://github.com/deepseek-ai/dsh-superagent-prototype/blob/8c32a9dc5d72c033816c6a8110b37f40cf94fba4/README.md) 开篇声明 | 不把研究文档、内部经验或未来方向写成已交付能力 |
-| 默认观察只记录推断请求的“would accept”，明确请求仍可执行 | 文档规则 | [docs/002-authorization.md](https://github.com/deepseek-ai/dsh-superagent-prototype/blob/8c32a9dc5d72c033816c6a8110b37f40cf94fba4/docs/002-authorization.md) Accept mode and rules | 初次研究需要分开理解候选记录与真实执行；未审 gate 代码 |
-| 消息和引用不能更改授权，订阅只传上下文 | 文档规则 | [docs/002-authorization.md](https://github.com/deepseek-ai/dsh-superagent-prototype/blob/8c32a9dc5d72c033816c6a8110b37f40cf94fba4/docs/002-authorization.md) Two paths；[docs/004-prompts.md](https://github.com/deepseek-ai/dsh-superagent-prototype/blob/8c32a9dc5d72c033816c6a8110b37f40cf94fba4/docs/004-prompts.md) Assembly and precedence | 有助于分析输入与权限边界，但未经源码检查或攻击测试，不能保证无提示注入风险 |
-| 命令以操作员 OS 用户身份免确认执行，包装器不是安全边界 | 文档明确限制 | [docs/003-execution.md](https://github.com/deepseek-ai/dsh-superagent-prototype/blob/8c32a9dc5d72c033816c6a8110b37f40cf94fba4/docs/003-execution.md) The Executor、Execution variables | 不能将每任务目录和命令黑名单误称为强隔离，绝对路径仍可执行程序 |
-| 自动合并主要由交付提示词约束，宿主无专门合并决策 | 文档明确限制 | [docs/003-execution.md](https://github.com/deepseek-ai/dsh-superagent-prototype/blob/8c32a9dc5d72c033816c6a8110b37f40cf94fba4/docs/003-execution.md) Merging | 默认少于 200 行及审批要求不是不可绕过保证；真正强制审批需依赖平台分支保护等配置，本库未核验 |
-| 全局暂停处理不打断正在运行的 Executor turn | 文档明确限制 | [docs/003-execution.md](https://github.com/deepseek-ai/dsh-superagent-prototype/blob/8c32a9dc5d72c033816c6a8110b37f40cf94fba4/docs/003-execution.md) Pause processing | 应与人停止 Ticket、进程停机区分；不能把“暂停”当作所有外部动作即时停止 |
+| 关键结论 | 性质 | 固定版本依据 |
+|---|---|---|
+| 研究原型不是正式产品，公开版也不完全等于内部系统 | 项目自述 | [README.md](https://github.com/deepseek-ai/dsh-superagent-prototype/blob/8c32a9dc5d72c033816c6a8110b37f40cf94fba4/README.md) 开篇声明 |
+| 默认观察只记录推断请求的“would accept”，明确请求仍可执行 | 文档规则 | [docs/002-authorization.md](https://github.com/deepseek-ai/dsh-superagent-prototype/blob/8c32a9dc5d72c033816c6a8110b37f40cf94fba4/docs/002-authorization.md) Accept mode and rules |
+| 消息和引用不能更改授权，订阅只传上下文 | 文档规则 | [docs/002-authorization.md](https://github.com/deepseek-ai/dsh-superagent-prototype/blob/8c32a9dc5d72c033816c6a8110b37f40cf94fba4/docs/002-authorization.md) Two paths；[docs/004-prompts.md](https://github.com/deepseek-ai/dsh-superagent-prototype/blob/8c32a9dc5d72c033816c6a8110b37f40cf94fba4/docs/004-prompts.md) Assembly and precedence |
+| 命令以操作员 OS 用户身份免确认执行，包装器不是安全边界 | 文档明确限制 | [docs/003-execution.md](https://github.com/deepseek-ai/dsh-superagent-prototype/blob/8c32a9dc5d72c033816c6a8110b37f40cf94fba4/docs/003-execution.md) The Executor、Execution variables |
+| 自动合并主要由交付提示词约束，宿主无专门合并决策 | 文档明确限制 | [docs/003-execution.md](https://github.com/deepseek-ai/dsh-superagent-prototype/blob/8c32a9dc5d72c033816c6a8110b37f40cf94fba4/docs/003-execution.md) Merging |
+| 全局暂停处理不打断正在运行的 Executor turn | 文档明确限制 | [docs/003-execution.md](https://github.com/deepseek-ai/dsh-superagent-prototype/blob/8c32a9dc5d72c033816c6a8110b37f40cf94fba4/docs/003-execution.md) Pause processing |
 
 ## 标签与相关问题
 

@@ -50,18 +50,18 @@
 
 ## 关键摘要的原文依据
 
-| 关键摘要 | 性质 | 原文依据 | 本库判断与证据缺口 |
-|---|---|---|---|
-| 管理 Agent 用到的技能基本就是管理团队的技能 | 作者主张 | 正文开头，搜索 `The skills for managing agents` | 作者随即限定“management”指“让他人的工作产生好结果”，并说不必去做那种消失进日历的管理者；不能只截前半句 |
-| 验证机制是最高杠杆的一条 | 作者判断（章节排序） | 正文 `Give it a way to check its work`，搜索 `guardrails` | 排序是作者经验，没有实验支持；机制本身与 R0004/R0017 一致 |
-| Agent 停下是因为“看起来完成了” | 转述官方文档 | 正文引用 [Claude Code best-practices](https://code.claude.com/docs/en/best-practices)，搜索 `agents stop when the work looks done` | 属对产品文档的转述，本轮未打开该文档核对版本与原文 |
-| 只写仓库里没有的上下文 | 作者方法 | 正文 `Set clear context`，搜索 `not in the repo` | 依赖“Agent 会主动读代码”这一前提；对不读仓库或弱模型的场景不成立 |
-| prompts 是请求，hooks / deny 规则是要求 | 转述产品机制 + 作者判断 | 正文 `Let it decide, enforce only what can't bend`，搜索 `requests that the model can consider` | 机制属产品事实，本轮未核验当前版本行为；“过度流程是新的微观管理”是价值判断 |
-| 两次纠正失败就该换会话重写 | 作者经验阈值 | 正文 `Steer early, reset fast`，搜索 `two failed attempts` | 没有数据支持“两次”；可执行，但不同任务复杂度下阈值应不同 |
-| 大 diff 绿灯就批准是“批准”而非审查 | 作者自身教训 | 正文 `Delegate the task, never the judgment`，搜索 `code ratification` | 单一轶事（600 行 diff、差点推送），但作者明确自陈踩坑，方向可借鉴 |
-| 规模化的关键是“少监控”而不是“多监控” | 作者主张 | 正文 `Scale verification, not attention`，搜索 `orchestration tax` | 与 R0028 的配额/门禁、R0026 的待人工面板同向；缺少注意力成本测量 |
-| 用 AI 写的代码占比不是好指标，应同时量返工 | 引用 Grove 的“测量配反向测量” | 正文 `measure with a countermeasure` | 指标方向合理；具体指标（PR 周期、revert 率）的采集成本与口径未讨论 |
-| 类比在七处不成立 | 作者自陈限制 | 正文 `Where the analogy breaks`，七条列表 | 这是文中最重要的自我限制，转述时最容易丢；不能据此推断“能管 Agent 就能管人” |
+| 关键摘要 | 性质 | 原文依据 |
+|---|---|---|
+| 管理 Agent 用到的技能基本就是管理团队的技能 | 作者主张 | 正文开头，搜索 `The skills for managing agents` |
+| 验证机制是最高杠杆的一条 | 作者判断（章节排序） | 正文 `Give it a way to check its work`，搜索 `guardrails` |
+| Agent 停下是因为“看起来完成了” | 转述官方文档 | 正文引用 [Claude Code best-practices](https://code.claude.com/docs/en/best-practices)，搜索 `agents stop when the work looks done` |
+| 只写仓库里没有的上下文 | 作者方法 | 正文 `Set clear context`，搜索 `not in the repo` |
+| prompts 是请求，hooks / deny 规则是要求 | 转述产品机制 + 作者判断 | 正文 `Let it decide, enforce only what can't bend`，搜索 `requests that the model can consider` |
+| 两次纠正失败就该换会话重写 | 作者经验阈值 | 正文 `Steer early, reset fast`，搜索 `two failed attempts` |
+| 大 diff 绿灯就批准是“批准”而非审查 | 作者自身教训 | 正文 `Delegate the task, never the judgment`，搜索 `code ratification` |
+| 规模化的关键是“少监控”而不是“多监控” | 作者主张 | 正文 `Scale verification, not attention`，搜索 `orchestration tax` |
+| 用 AI 写的代码占比不是好指标，应同时量返工 | 引用 Grove 的“测量配反向测量” | 正文 `measure with a countermeasure` |
+| 类比在七处不成立 | 作者自陈限制 | 正文 `Where the analogy breaks`，七条列表 |
 
 ## 标签与相关问题
 
