@@ -9,7 +9,6 @@
 - 平台：独立网站 / 个人博客
 - 形式：文章
 - 原文发布日期：2026-10-13（[文章页](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/)）
-- 日期依据：见原文发布日期字段所附来源说明
 - 收录日期：2026-11-14
 - 内容处理：已有正文与 AI 摘要
 - 正文语言：英语；未提供译文
@@ -19,11 +18,11 @@
 
 ## 阅读前：作者是谁
 
-[Felix Rieseberg](../../authors/A0001.md) 是 Anthropic 技术成员，有 Claude.ai、Cowork 和 Code Desktop 的工程领导经历，也是 Electron 共同维护者。可进入作者档案查看事实出处、核验日期与头衔边界。
+[Felix Rieseberg](../../authors/A0001.md) 是 Anthropic 技术成员，有 Claude.ai、Cowork 和 Code Desktop 的工程领导经历，也是 Electron 共同维护者。
 
 ## 正文
 
-[阅读英文正文](正文.md)。当前已提供正文，本页摘要由 AI 根据该正文整理，不代表用户已读、理解或实践。
+[阅读英文正文](正文.md)
 
 ## 一句话说明
 
