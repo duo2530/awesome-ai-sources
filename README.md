@@ -32,7 +32,7 @@
 | claude.dev | 独立网站 | 1 篇 | [来源记录](sources/S0027.md) |
 | Anthropic Research | 独立网站 | 1 篇 | [来源记录](sources/S0028.md) |
 | Jane Street Blog | 独立网站 | 0 篇 | [来源记录](sources/S0029.md) |
-| Anthropic Engineering | 独立网站 | 1 篇（正文待提供） | [来源记录](sources/S0030.md) |
+| Anthropic Engineering | 独立网站 | 1 篇 | [来源记录](sources/S0030.md) |
 | AI Engineer | YouTube | 1 条 | [来源记录](sources/S0031.md) |
 
 ## 许可与来源
