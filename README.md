@@ -11,9 +11,9 @@
 | Felix Rieseberg 的个人博客 | 独立网站 | 1 篇 | [来源记录](sources/S0002.md) · [作者背景](authors/A0001.md) |
 | X / @uudonX | X | 1 条 | [来源记录](sources/S0003.md) · [作者背景](authors/A0002.md) |
 | X / lauren（@poteto） | X | 4 条 | [来源记录](sources/S0004.md) · [作者背景](authors/A0003.md) |
-| 千问AI平台 | 微信公众号 | 4 篇 | [来源记录](sources/S0005.md) |
+| 千问AI平台 | 微信公众号 | 5 篇 | [来源记录](sources/S0005.md) |
 | vikingz.me 博客（名称待确认） | 独立网站 | 1 篇 | [来源记录](sources/S0006.md) |
-| 腾讯技术工程 | 微信公众号 | 2 篇 | [来源记录](sources/S0007.md) |
+| 腾讯技术工程 | 微信公众号 | 3 篇 | [来源记录](sources/S0007.md) |
 | Claude / Resources Articles | 独立网站 | 2 篇 | [来源记录](sources/S0008.md) |
 | Kiro Blog | 独立网站 | 1 篇 | [来源记录](sources/S0009.md) |
 | GitHub / kirodotdev | GitHub | 1 个仓库 | [来源记录](sources/S0010.md) |
@@ -110,7 +110,7 @@
 
 ## 下一步处理
 
-本轮按 issue #8、#5 收录 [R0033](resources/R0033/README.md) 与 [R0034](resources/R0034/README.md)，两条都有正文与 AI 摘要。R0033 的作者已按用户确认记为 Addy Osmani（正文以团队第一人称写作）；R0032 的发布日期已按用户 2026-11-17 提供的 2026-01-29 补上，原页未打开核验。R0035、R0036、R0037 已补充正文（R0037 是带时间戳的演讲转录），三条都已整理摘要、标签与问题关联。下一步是读正文、带问题检索，而不是补元信息。综合页目前只有 1 页，语义巡检按需执行，尚未配置定时任务。
+[R0038](resources/R0038/README.md)（千问AI平台，2026-11-30）与 [R0039](resources/R0039/README.md)（腾讯技术工程，2026-11-30）已收录链接，正文待提供，作者未记录，摘要、标签与问题尚未整理。此前 R0033–R0037 已有正文与摘要。综合页目前只有 1 页，语义巡检按需执行，尚未配置定时任务。
 
 ## 如何开始
 
