@@ -45,13 +45,13 @@
 
 ## 关键摘要的原文依据
 
-| 关键摘要 | 性质 | 原文依据 | 本库判断与证据缺口 |
-|---|---|---|---|
-| 三层分别是原始资料、生成的 Wiki、维护规则 | 作者模式定义 | [正文](正文.md)，Architecture，搜索 `There are three layers` | 支持职责分离，不要求照搬固定目录；来源保真也不代表资料观点必然正确 |
-| 新来源应修订已有综合认识，标出与旧观点的冲突 | 作者方法建议 | [正文](正文.md)，The core idea，搜索 `contradicts old claims` | 本库可据此维护问题答案与分歧；更新错误、覆盖有效观点仍需审阅 |
-| 有价值的查询结果可回存 | 作者方法建议 | [正文](正文.md)，Operations，搜索 `filed back into the wiki` | 回存前检查是否有新信息和可靠依据，避免把同一 AI 推断反复引用为独立证据 |
-| Lint 包含过时、矛盾、孤立与缺失联系 | 作者方法建议 | [正文](正文.md)，Operations，搜索 `Lint.` | 本地脚本目前主要查结构；矛盾与语义错误不能只靠链接检查发现 |
-| 中等规模可用索引导航，维护成本接近零 | 作者经验与强主张 | [正文](正文.md)，Indexing and logging、Why this works | 约百来源的规模是作者经验，不是阈值或性能测量；“不会漏更新”和接近零成本没有充分保证 |
+| 关键摘要 | 性质 | 原文依据 |
+|---|---|---|
+| 三层分别是原始资料、生成的 Wiki、维护规则 | 作者模式定义 | [正文](正文.md)，Architecture，搜索 `There are three layers` |
+| 新来源应修订已有综合认识，标出与旧观点的冲突 | 作者方法建议 | [正文](正文.md)，The core idea，搜索 `contradicts old claims` |
+| 有价值的查询结果可回存 | 作者方法建议 | [正文](正文.md)，Operations，搜索 `filed back into the wiki` |
+| Lint 包含过时、矛盾、孤立与缺失联系 | 作者方法建议 | [正文](正文.md)，Operations，搜索 `Lint.` |
+| 中等规模可用索引导航，维护成本接近零 | 作者经验与强主张 | [正文](正文.md)，Indexing and logging、Why this works |
 
 ## 标签与相关问题
 

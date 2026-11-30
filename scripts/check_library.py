@@ -180,7 +180,7 @@ def check_library(root=ROOT):
         meta = fields(text)
         metadata[file] = meta
         for key in ('内容编号', '原链接', '发布来源', '形式', '原文发布日期',
-                    '日期依据', '收录日期', '内容处理', '我的阅读'):
+                    '收录日期', '内容处理', '我的阅读'):
             occurrences = re.findall(r'^- ' + re.escape(key) + r'：([^\n]*)$', text, re.M)
             if len(occurrences) != 1 or not occurrences[0].strip():
                 error(file, f'字段“{key}”必须唯一且非空')

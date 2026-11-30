@@ -27,6 +27,8 @@
 
 补充：[R0037：All Code Is Slop (Except Mine)](../resources/R0037/README.md)：代码库是花园，反模式会被下一个 Agent 复制；Dune 禁 `useEffect`、禁止 Electron 跨层 import、禁 99% 注释，用要求修根因的 lint 替代解释性注释。
 
+补充：[R0039：LoopForge 实战指南](../resources/R0039/README.md)：用“架构守护”和“补充单测”两个定时任务做小步清理，限制单次改动量与待合入 PR 数，避免评审队列被后台任务堵死；效果数字仅为单次运行转述。
+
 ## 我的实践
 
 未记录。本问题由资料归纳，不表示用户已经遇到或采用。

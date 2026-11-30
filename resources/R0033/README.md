@@ -72,20 +72,20 @@
 
 ## 关键摘要的原文依据
 
-| 关键摘要 | 性质 | 原文依据 | 本库判断与证据缺口 |
-|---|---|---|---|
-| Claude Code 团队约 90% 代码由 Claude 写与审 | 团队自述（背景） | 开头第一段 “~90%”；链接 claude.dev 的评审文章 | 口径（行数或 PR 数）未给；属团队自述 |
-| 没有验证循环只能跑一两个 Claude，有了可跑几十上百 | 作者陈述（推论） | 开头 “Without them, you can really only run one or two Claudes…” | 未给并行实测或失败率；是规模主张不是测量 |
-| 独立 grader 让任务成功率最多提高 10 分 | 团队内部测试 | 开头 “improved task success by up to 10 points”；链接 managed agents 文章 | 无样本、任务集与统计口径；“最多”是上限 |
-| 三类测试值得投入：E2E、属性、差分 | 作者主张 | “3 tests worth investing in” 三个小标题 | 是经验排序，不是对照实验 |
-| flaky 与慢测试会训练出错误行为 | 作者陈述 | “If your tests are flaky…” 段 | 机制解释合理，但无数据 |
-| 验证意味着运行改动，而非只看测试 | 团队做法 | “Verification means running the change”；verify skill 段 | 依赖可启动的完整环境；文中未谈环境维护成本 |
-| 检查三轮失败后交人 | 团队做法 | “If a check is still failing after three rounds, Claude stops…” | 轮次是团队经验值；无逃逸率数据 |
-| 可靠性清单 39 项，Claude 只查匹配的 3–10 项 | 团队做法 | “39 items…usually 3 to 10” | 清单未公开，无法核对触发条件质量 |
-| 变更不能修改评判自己的检查，评审绑定 commit | 机制规则 | “Changes can't modify their own checks”；`REVIEW.md` 从 base 分支读 | 可直接借鉴；豁免与绕过路径文中已承认存在 |
-| commit gate 有 off / observe / enforce，两次拦截后放行 | 团队做法（新门上线方式） | “Start a new gate in observe mode” | 观察期长度、误报率未给 |
-| 用 revert 与干净子集给 reviewer 打分，调 recall 到接近过拟合 | 团队做法（评测） | “Test your checks on what actually matters” | 方法可借；数字与数据集仍未公开 |
-| 把 miss 变成规则要经反证与人审，flaky 找不到根因就删 | 团队做法（规则治理） | “Turn misses into rules” | 与 R0031 的规则维护同源；删除测试是强主张，需按项目判断 |
+| 关键摘要 | 性质 | 原文依据 |
+|---|---|---|
+| Claude Code 团队约 90% 代码由 Claude 写与审 | 团队自述（背景） | 开头第一段 “~90%”；链接 claude.dev 的评审文章 |
+| 没有验证循环只能跑一两个 Claude，有了可跑几十上百 | 作者陈述（推论） | 开头 “Without them, you can really only run one or two Claudes…” |
+| 独立 grader 让任务成功率最多提高 10 分 | 团队内部测试 | 开头 “improved task success by up to 10 points”；链接 managed agents 文章 |
+| 三类测试值得投入：E2E、属性、差分 | 作者主张 | “3 tests worth investing in” 三个小标题 |
+| flaky 与慢测试会训练出错误行为 | 作者陈述 | “If your tests are flaky…” 段 |
+| 验证意味着运行改动，而非只看测试 | 团队做法 | “Verification means running the change”；verify skill 段 |
+| 检查三轮失败后交人 | 团队做法 | “If a check is still failing after three rounds, Claude stops…” |
+| 可靠性清单 39 项，Claude 只查匹配的 3–10 项 | 团队做法 | “39 items…usually 3 to 10” |
+| 变更不能修改评判自己的检查，评审绑定 commit | 机制规则 | “Changes can't modify their own checks”；`REVIEW.md` 从 base 分支读 |
+| commit gate 有 off / observe / enforce，两次拦截后放行 | 团队做法（新门上线方式） | “Start a new gate in observe mode” |
+| 用 revert 与干净子集给 reviewer 打分，调 recall 到接近过拟合 | 团队做法（评测） | “Test your checks on what actually matters” |
+| 把 miss 变成规则要经反证与人审，flaky 找不到根因就删 | 团队做法（规则治理） | “Turn misses into rules” |
 
 ## 标签与相关问题
 

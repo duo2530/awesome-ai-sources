@@ -1,11 +1,3 @@
-# 协作约定
-
-- 每次回复以 TechPlant 开头，使用简体中文。
-- Python 优先使用 `.\.venv\Scripts\python.exe`，不存在时使用全局 Python。
-- Git 提交信息使用简体中文。
-- 用户存在明显错误或决策冲突时，直接指出并说明依据。
-- 必须提问时使用同步 `request_user_input` 并等待回复，不使用异步提问。同步工具不可用时列出编号选项并暂停。
-
 ## 本仓库任务
 
 按 [WORKFLOW.md](WORKFLOW.md) 维护来源、内容、摘要、标签和问题索引。

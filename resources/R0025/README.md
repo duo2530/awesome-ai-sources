@@ -42,14 +42,14 @@
 
 ## 关键摘要的原文依据
 
-| 关键摘要 | 性质 | 原文依据 | 本库判断与证据缺口 |
-|---|---|---|---|
-| 作者所说的结束主要指手写代码与逐行人审退居次要地位 | 作者观点与预测 | [正文](正文.md)，开篇搜索 `What I mean by this`、`reviewing only the end result` | 不等于软件需求、设计、验证、支持工作消失；未有系统性的职业或质量对照数据 |
-| 第三方案例需要并行执行框架与大额 token 资源 | 作者转述及解释 | [正文](正文.md)，Anthropic and OpenAI developers live in the near future，搜索 `6,778 commits`、`$165,000` | 无外部核验；费用为 API 标价估算，不是本库测量或已取得账单，原实现作为参照也影响迁移条件 |
-| Iceberg 功能需运行真实集群和外部客户端验证，发现问题后修正 | 作者实践自述 | [正文](正文.md)，My experience report from the field，搜索 `14 hours later`、`DuckDB and PyIceberg` | 缺测试清单、环境版本、失败与回归报告，不能只凭作者描述认定完整正确 |
-| 复制系统初版之后还进行测试部署、观察与迭代 | 作者实践自述 | [正文](正文.md)，搜索 `28 hours later`、`observe the metrics and logs` | 完成初版时间不等于生产交付时间；未取得运行日志、持久性和故障恢复数据 |
-| 两个功能未发布、未支持、不是生产就绪 | 作者明确限定 | [正文](正文.md)，搜索 `neither of these things is currently shipped`、`production ready` | 与前述“可运行”同时保留，不把测试环境运行改写为正式产品能力 |
-| 更便宜、更快模型将使多数人获得同等交付能力 | 作者未来预测 | [正文](正文.md)，The near future for us programming peasants | 缺可复核预测评测及可得性、价格依据；当前不把它用于本项目的成本承诺或工具配置 |
+| 关键摘要 | 性质 | 原文依据 |
+|---|---|---|
+| 作者所说的结束主要指手写代码与逐行人审退居次要地位 | 作者观点与预测 | [正文](正文.md)，开篇搜索 `What I mean by this`、`reviewing only the end result` |
+| 第三方案例需要并行执行框架与大额 token 资源 | 作者转述及解释 | [正文](正文.md)，Anthropic and OpenAI developers live in the near future，搜索 `6,778 commits`、`$165,000` |
+| Iceberg 功能需运行真实集群和外部客户端验证，发现问题后修正 | 作者实践自述 | [正文](正文.md)，My experience report from the field，搜索 `14 hours later`、`DuckDB and PyIceberg` |
+| 复制系统初版之后还进行测试部署、观察与迭代 | 作者实践自述 | [正文](正文.md)，搜索 `28 hours later`、`observe the metrics and logs` |
+| 两个功能未发布、未支持、不是生产就绪 | 作者明确限定 | [正文](正文.md)，搜索 `neither of these things is currently shipped`、`production ready` |
+| 更便宜、更快模型将使多数人获得同等交付能力 | 作者未来预测 | [正文](正文.md)，The near future for us programming peasants |
 
 ## 标签与相关问题
 

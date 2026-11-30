@@ -67,20 +67,20 @@
 
 ## 关键摘要的原文依据
 
-| 关键摘要 | 性质 | 原文依据 | 本库判断与证据缺口 |
-|---|---|---|---|
-| 记忆分四层：transcripts、notes、representations、injected context | 作者陈述 | 开头 Figure 1 与图注；第一节 | 层级清楚，但保留、清理与迁移规则未给 |
-| 写下规则等于预测未来会用到它 | 作者陈述（观点） | “Memory can be a prediction about what the future will need” | 可作为判断“该不该记”的启发，不是测量结果 |
-| CL-Bench 上 Opus 5.5 从 0.655 提到 0.838 | 团队自述（自评） | Figure 3 图注与同节正文 | 题目、评分器与运行次数未公开；不能当通用基准 |
-| Pokémon 里 Sonnet 3.7 写 413 个文件只得 1 枚徽章，Fable 5 写 10 个文件得 4 枚 | 团队自述（观察） | “Claude has learned to judge salience”；Figure 4 | 单次运行对比，模型代际不同，不能只归因于记忆策略 |
-| 固定规则“只记录失败”反而降低记忆增益 | 团队自述（消融） | Figure 5 右；同节正文 | 只测了一条规则；其他规则是否同样反效果未知 |
-| dreaming 对照 transcript 纠正错误笔记后到达 Cerulean City | 团队自述（个案） | “Dreaming can correct memory”；Figure 7、8 | 单场景个案，不能推出普遍纠错率 |
-| 128 个会话把 25 题达标率从 13% 提到 48% | 团队自述（自评） | Figure 10；Stainless 语料段 | 语料与评分标准为企业内部数据，未公开 |
-| wiki + 搜索 61%，只用搜索 53% | 团队自述（自评） | Figure 10 与同节正文 | 差异依赖题库；单文档题上 wiki 无明显收益 |
-| 每题省约 2 万 token | 团队自述（观测） | “Using search and the wiki also saved…” | 口径（输入或输出、是否含 wiki 维护成本）未说明 |
-| 共享表覆盖导致 41/57，改为每合同一页后 57/57 | 团队自述（个案） | Figure 14；合同条款段 | 单个 LAB 任务，不能直接外推到其他并发写入场景 |
-| Claude Code 只注入 `MEMORY.md` 前 200 行 / 25 KB | 产品文档陈述 | “Dreaming can promote notes up the memory hierarchy” | 属产品行为说明，本库未在本地验证 |
-| 何时写记忆、如何防过期仍是开放问题 | 作者陈述（未解问题） | “Thinking backward, looking forward” | 文章自己承认没有答案；引用时不要当成已完成的方法论 |
+| 关键摘要 | 性质 | 原文依据 |
+|---|---|---|
+| 记忆分四层：transcripts、notes、representations、injected context | 作者陈述 | 开头 Figure 1 与图注；第一节 |
+| 写下规则等于预测未来会用到它 | 作者陈述（观点） | “Memory can be a prediction about what the future will need” |
+| CL-Bench 上 Opus 5.5 从 0.655 提到 0.838 | 团队自述（自评） | Figure 3 图注与同节正文 |
+| Pokémon 里 Sonnet 3.7 写 413 个文件只得 1 枚徽章，Fable 5 写 10 个文件得 4 枚 | 团队自述（观察） | “Claude has learned to judge salience”；Figure 4 |
+| 固定规则“只记录失败”反而降低记忆增益 | 团队自述（消融） | Figure 5 右；同节正文 |
+| dreaming 对照 transcript 纠正错误笔记后到达 Cerulean City | 团队自述（个案） | “Dreaming can correct memory”；Figure 7、8 |
+| 128 个会话把 25 题达标率从 13% 提到 48% | 团队自述（自评） | Figure 10；Stainless 语料段 |
+| wiki + 搜索 61%，只用搜索 53% | 团队自述（自评） | Figure 10 与同节正文 |
+| 每题省约 2 万 token | 团队自述（观测） | “Using search and the wiki also saved…” |
+| 共享表覆盖导致 41/57，改为每合同一页后 57/57 | 团队自述（个案） | Figure 14；合同条款段 |
+| Claude Code 只注入 `MEMORY.md` 前 200 行 / 25 KB | 产品文档陈述 | “Dreaming can promote notes up the memory hierarchy” |
+| 何时写记忆、如何防过期仍是开放问题 | 作者陈述（未解问题） | “Thinking backward, looking forward” |
 
 ## 标签与相关问题
 
