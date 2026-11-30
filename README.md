@@ -51,6 +51,10 @@
 
 - [All Code Is Slop (Except Mine) — Lauren Tan](resources/R0037/README.md)（2026-11-14）：先把约束沉进代码与验证，再自动合并；团队自述 11,000 PRs、约 0.5% revert。
 
+- [基于 LLM Wiki、OKF 与 Git 的Agent知识库：淘宝直播互动团队的AI Coding实践](resources/R0038/README.md)（2026-11-30）：把业务知识按域、场景、共享知识写进 Git，让 Agent 逐层读取并回源核验；两批内部测评得分为团队自述；[散落资料怎样形成可追溯知识库？](problems/散落资料如何形成可追溯知识库.md)
+
+- [让AI 24小时维护自己的代码仓库：腾讯LoopForge实战指南](resources/R0039/README.md)（2026-11-30）：10 步搭起沙箱、带脚本门禁的 SOP 与五个错峰定时任务，护栏写在 Prompt 里；项目方教程，结果为自述；[可信自动化闭环怎么建？](problems/可信自动化闭环怎么建.md)
+
 - [How AI assistance impacts the formation of coding skills](resources/R0032/README.md)（2026-01-29）：52 人随机对照实验显示 AI 辅助降低任务后掌握度、速度提升不显著；[用 AI 提效后怎样保住技能？](problems/用AI提效后如何保住技能.md)
 
 - [How the Claude Code team does code review](resources/R0031/README.md)（2026-10-15）：六层检查加回滚线、用事故当评测集、评审必须收敛；三位作者合署，数字为团队自述。
@@ -110,7 +114,7 @@
 
 ## 下一步处理
 
-[R0038](resources/R0038/README.md)（千问AI平台，2026-11-30）与 [R0039](resources/R0039/README.md)（腾讯技术工程，2026-11-30）已收录链接，正文待提供，作者未记录，摘要、标签与问题尚未整理。此前 R0033–R0037 已有正文与摘要。综合页目前只有 1 页，语义巡检按需执行，尚未配置定时任务。
+R0033–R0039 均已有正文与摘要。R0038、R0039 的作者个人任职、效果数字与方案均未核验或实践，阅读状态未记录。综合页目前只有 1 页，语义巡检按需执行，尚未配置定时任务。
 
 ## 如何开始
 
