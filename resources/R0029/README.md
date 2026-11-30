@@ -54,15 +54,15 @@ README 明确写：**AI 从不合并、也不推送受保护分支**。
 
 ## 关键结论的依据
 
-| 关键结论 | 性质 | 固定版本依据 | 本库判断与证据缺口 |
-|---|---|---|---|
-| 以 GitHub Issue 作为唯一状态存储，无数据库与队列 | 项目自述 | [README.md](https://github.com/orbi-build/orbi/blob/3a6c4b6946a802b2c988c6c7e9a162580f9aaa77/README.md) 开头与 Why Orbi | 减少第二套任务系统，但把并发与锁语义交给 GitHub；实际同步与竞态处理未读代码 |
-| 只有通过独立评审的 head 才能合并 | 项目自述（关键安全声明） | README The loop、Why Orbi | 这是最值得核验的机制：是否由平台分支保护强制、能否绕过，本轮未审实现 |
-| AI 不合并、不推送受保护分支 | 项目自述 | README Why Orbi | 与“自动合并”的常见宣称相反，属保守设计；是否成立需看 runner 权限与仓库设置 |
-| 失败即停：不可恢复错误标 `ai-blocked` 交人 | 项目自述 | README What it does | 比静默重试更可审计；但“不可恢复”的判定规则未读 |
-| `run_id` 串联日志与 GitHub 评论，可单次 grep 还原时间线 | 项目自述 | README Why Orbi | 可观察性设计具体；未在真实运行中验证一致性 |
-| 依赖 Python ≥3.14、uv、GitHub CLI ≥2.94 与 Pi | 项目自述（前置条件） | README Quick start、Ready check | 版本要求很新，Ubuntu 24.04 自带 Python 3.12 不满足；macOS 支持作者自述尚未在真机验证 |
-| 许可为 AGPL-3.0 或 Sustainable Use License v1.0 | 项目自述 | README License | 自用与改码免费；把它作为服务售卖需商业授权。本库未做法务判断 |
+| 关键结论 | 性质 | 固定版本依据 |
+|---|---|---|
+| 以 GitHub Issue 作为唯一状态存储，无数据库与队列 | 项目自述 | [README.md](https://github.com/orbi-build/orbi/blob/3a6c4b6946a802b2c988c6c7e9a162580f9aaa77/README.md) 开头与 Why Orbi |
+| 只有通过独立评审的 head 才能合并 | 项目自述（关键安全声明） | README The loop、Why Orbi |
+| AI 不合并、不推送受保护分支 | 项目自述 | README Why Orbi |
+| 失败即停：不可恢复错误标 `ai-blocked` 交人 | 项目自述 | README What it does |
+| `run_id` 串联日志与 GitHub 评论，可单次 grep 还原时间线 | 项目自述 | README Why Orbi |
+| 依赖 Python ≥3.14、uv、GitHub CLI ≥2.94 与 Pi | 项目自述（前置条件） | README Quick start、Ready check |
+| 许可为 AGPL-3.0 或 Sustainable Use License v1.0 | 项目自述 | README License |
 
 ## 标签与相关问题
 

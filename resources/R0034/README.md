@@ -56,18 +56,18 @@
 
 ## 关键摘要的原文依据
 
-| 关键摘要 | 性质 | 原文依据 | 本库判断与证据缺口 |
-|---|---|---|---|
-| 16 个会话、$15.98、约 8 小时、跨 3 天 | 作者自述 | “Cost and Time” 一节 | 时间是估计；$15.98 是特定工具与时间点的价格，不是通用成本 |
-| 仍有大量人工编码 | 作者自述 | 开头 “Important: there is a lot of human coding, too.” | 没有人工/自动代码比例，无法量化 |
-| 先规划、只出计划不写码 | 作者做法 | “First Session: Prototyping the UI”；“Consult the oracle” | 计划质量依赖作者的领域判断；无对照 |
-| AI 适合做原型与灵感 | 作者主张 | “AI is a very good prototyper”；“AI is excellent at being my muse” | 是个人经验，文中也承认会整段丢弃 |
-| 撞墙时人必须接管 | 作者陈述 | “Hitting a Wall”；chats 11–14 | 何时该接管没有客观判据，靠作者判断 |
-| cleanup 让作者真正理解代码 | 作者陈述 | “Cleanup Sessions”；“anti-slop session” | 因果是作者自述，没有测量理解程度 |
-| 四次更具体的提示全部失败，最后改方案 | 作者自述（过程记录） | “Facing The Bug” 四次 prompt | 失败原因未独立核验；改方案依赖“隐藏标题栏本来也要支持” |
-| 后端 agent 实现被整体丢弃，因 view model 结构不好 | 作者自述 | “Starting the Backend”；“Cleanup Again, Big Time” | 说明 AI 产出质量受中间数据结构影响；单例 |
-| 最终人工 review 是交付前提 | 作者主张（脚注强调） | 脚注 5 “Final manual review is super super super important” | 与库内 R0031、R0030 的人工门方向一致；本文没有 review 清单 |
-| 作者不为 AI 公司工作 | 利益声明 | 脚注 3；正文 “I'm not associated financially with any AI company” | 降低软文嫌疑，但不等于结论可推广 |
+| 关键摘要 | 性质 | 原文依据 |
+|---|---|---|
+| 16 个会话、$15.98、约 8 小时、跨 3 天 | 作者自述 | “Cost and Time” 一节 |
+| 仍有大量人工编码 | 作者自述 | 开头 “Important: there is a lot of human coding, too.” |
+| 先规划、只出计划不写码 | 作者做法 | “First Session: Prototyping the UI”；“Consult the oracle” |
+| AI 适合做原型与灵感 | 作者主张 | “AI is a very good prototyper”；“AI is excellent at being my muse” |
+| 撞墙时人必须接管 | 作者陈述 | “Hitting a Wall”；chats 11–14 |
+| cleanup 让作者真正理解代码 | 作者陈述 | “Cleanup Sessions”；“anti-slop session” |
+| 四次更具体的提示全部失败，最后改方案 | 作者自述（过程记录） | “Facing The Bug” 四次 prompt |
+| 后端 agent 实现被整体丢弃，因 view model 结构不好 | 作者自述 | “Starting the Backend”；“Cleanup Again, Big Time” |
+| 最终人工 review 是交付前提 | 作者主张（脚注强调） | 脚注 5 “Final manual review is super super super important” |
+| 作者不为 AI 公司工作 | 利益声明 | 脚注 3；正文 “I'm not associated financially with any AI company” |
 
 ## 标签与相关问题
 

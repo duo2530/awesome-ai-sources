@@ -59,20 +59,20 @@
 
 ## 关键摘要的原文依据
 
-| 关键摘要 | 性质 | 原文依据 | 本库判断与证据缺口 |
-|---|---|---|---|
-| always-on 实际大部分时间在睡，按 run 工作 | 作者陈述（定义） | “The cycle behind the always-on agent” 与 Figure 1 图注 | 定义清楚；没有给单 run 的时长或唤醒频率经验值 |
-| 五个原语：inbox、timers、memory、permissions、outbox | 作者陈述（架构） | “The core primitives” 与各小节标题 | 是面向产品的参考架构，不是唯一实现；文中未给完整参考代码 |
-| 事件应先进 inbox，而不是直接调用 Agent | 作者主张 | “Event inbox” 首段列举同时到达与崩溃丢失 | 合理；文中未给 inbox 吞吐或延迟数据 |
-| inbox 的四条最佳实践 | 作者主张 | “Event inbox” 末尾列表 | 可直接借用；其中“单 worker”与批量合并会影响延迟，需按产品权衡 |
-| timers 与 inbox 分表存放 | 作者主张 | “Timers” 段 | 好处是 inbox 只放待处理事件；文中未讨论时钟漂移或重复投递 |
-| memory 只存查不回来的内容，其余存指针 | 作者主张 | “Memory” 段 | 与 R0035 的层级一致；指针失效与权限未讨论 |
-| 上下文固定开销应保持精简并用 prompt caching | 作者主张 | “Inside the context window” | 属工程建议；节省幅度未量化 |
-| 权限是 always-on agent 风险最高的一层 | 作者陈述（风险判断） | “Permissions” 首段 | 与 R0028、R0029、R0031 的人工门方向一致；分类器误判率未给 |
-| deferred tool call 保存 session 后等用户回复，回复作为事件恢复 | 作者陈述（机制） | “Permissions” 的 Deferred tool calls | 是“停下来等人”的具体实现；等待期的隔离、超时与取消未展开 |
-| outbox 适合节流与错误恢复，起步可用 send 工具 | 作者主张 | “Outbox” 段 | 与“先安静”的建议配套；消息频率的评测方法只说“build evals” |
-| Opus 5.5 在长时程编码任务上每任务成本低 78% | 厂商自述 | 开头 “78% less per solved task” | 基准与口径未给；不能当用户项目成本预测 |
-| 用户回复与 timer 都能重新唤醒 Agent | 作者陈述（架构） | “How everything fits together” | 是循环闭合的关键；未讨论事件风暴下的背压 |
+| 关键摘要 | 性质 | 原文依据 |
+|---|---|---|
+| always-on 实际大部分时间在睡，按 run 工作 | 作者陈述（定义） | “The cycle behind the always-on agent” 与 Figure 1 图注 |
+| 五个原语：inbox、timers、memory、permissions、outbox | 作者陈述（架构） | “The core primitives” 与各小节标题 |
+| 事件应先进 inbox，而不是直接调用 Agent | 作者主张 | “Event inbox” 首段列举同时到达与崩溃丢失 |
+| inbox 的四条最佳实践 | 作者主张 | “Event inbox” 末尾列表 |
+| timers 与 inbox 分表存放 | 作者主张 | “Timers” 段 |
+| memory 只存查不回来的内容，其余存指针 | 作者主张 | “Memory” 段 |
+| 上下文固定开销应保持精简并用 prompt caching | 作者主张 | “Inside the context window” |
+| 权限是 always-on agent 风险最高的一层 | 作者陈述（风险判断） | “Permissions” 首段 |
+| deferred tool call 保存 session 后等用户回复，回复作为事件恢复 | 作者陈述（机制） | “Permissions” 的 Deferred tool calls |
+| outbox 适合节流与错误恢复，起步可用 send 工具 | 作者主张 | “Outbox” 段 |
+| Opus 5.5 在长时程编码任务上每任务成本低 78% | 厂商自述 | 开头 “78% less per solved task” |
+| 用户回复与 timer 都能重新唤醒 Agent | 作者陈述（架构） | “How everything fits together” |
 
 ## 标签与相关问题
 

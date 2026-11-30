@@ -16,3 +16,5 @@
 - [R0031：How the Claude Code team does code review](../resources/R0031/README.md)：用事故 PR 集合给评审器打分，任何提示词、工具或模型改动都要重跑；同时用人类对评论的反应衡量噪声。
 
 - [R0033：How the Claude Code team thinks about verification](../resources/R0033/README.md)：用 revert、maintainer 拒绝与干净子集给 reviewer 打分，分别统计原始、验证后与最终召回。
+
+- [R0038：Agent 知识库（淘宝直播互动团队）](../resources/R0038/README.md)：端到端生码测评与需求路由测评；基线是团队既有 RAG，样本与原始得分未公开。

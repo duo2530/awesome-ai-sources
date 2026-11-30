@@ -32,3 +32,5 @@
 - [R0033：How the Claude Code team thinks about verification](../resources/R0033/README.md)：验证循环把并行上限从一两个提到几十上百，但不靠叠加更贵的 reviewer 提高质量。
 
 - [R0037：All Code Is Slop (Except Mine)](../resources/R0037/README.md)：每个工程师像带几百上千个 Agent；Grokbot 的 connectors 与 routines 用于编排大规模 Agent，前提是代码库与门禁足够好。
+
+- [R0039：LoopForge 实战指南](../resources/R0039/README.md)：需求定型、方案、开发、独立评审分角色；五个定时任务按时刻错峰接力。

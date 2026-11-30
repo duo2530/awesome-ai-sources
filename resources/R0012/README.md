@@ -50,9 +50,9 @@
 
 ## 关键摘要的原文依据
 
-| 关键摘要 | 性质 | 原文依据 | 本库判断与证据缺口 |
-|---|---|---|---|
-| 按产物指定权威系统，其他记录保留引用或工作副本 | 作者陈述或方法建议 | [原始材料](正文.md)，Legacy systems and the source of truth；搜索 `Legacy systems and the source of truth` | 本库认为可指导多系统资料的责任划分；文章示例不证明同步、授权和防绕过机制已经实现。 |
+| 关键摘要 | 性质 | 原文依据 |
+|---|---|---|
+| 按产物指定权威系统，其他记录保留引用或工作副本 | 作者陈述或方法建议 | [原始材料](正文.md)，Legacy systems and the source of truth；搜索 `Legacy systems and the source of truth` |
 
 原文位置用于核对作者陈述，本库判断是编辑归纳；效果验证以实际实践记录为准。其余要点的定位与限制见下文。
 

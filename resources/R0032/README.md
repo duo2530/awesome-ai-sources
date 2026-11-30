@@ -58,18 +58,18 @@
 
 ## 关键摘要的原文依据
 
-| 关键摘要 | 性质 | 原文依据 | 本库判断与证据缺口 |
-|---|---|---|---|
-| AI 组测验低 17%，约近两个字母等级 | 作者陈述 | 开头结论段 “17% lower”；Results “nearly two letter grades” | “17%”是百分点还是相对降幅，正文未定义口径 |
-| AI 组 50%，手写组 67%，Cohen's d=0.738，p=0.01 | 作者陈述 | Results “averaged 50%… compared to 67%” | 图注写 “about 65%”，与正文 67% 不一致，回一手图表才能定 |
-| 速度快约 2 分钟，差异不显著 | 作者陈述 | Results；图注 “p = 0.391”；“about 23 minutes…versus about 25” | 任务是学新库；作者自述重复/熟悉任务可能不同 |
-| 调试题差距最大 | 作者陈述 | Results “largest gap in scores… debugging questions” | 只给定性判断，没有分题型分数 |
-| 六种使用模式对应不同掌握程度 | 作者陈述（定性观察） | “Qualitative analysis: AI interaction modes” | 作者明确“不建立因果”；每组 2–7 人，样本很小 |
-| 各组人数合计 24 人 | 作者陈述 | 六种模式的 n 值（4/4/4/2/3/7） | 与 52 人分两组不吻合，缺失说明，属待核验 |
-| 有人花 11 分钟、最多 15 次提问 | 作者陈述（观察） | “Several took up to 11 minutes (30% of the total time allotted)” | 提问时间抵消了部分提速；只有个案描述，无分布 |
-| 早期观察研究里 AI 可提速 80% | 作者引述自家前作 | Conclusion “reduce the time… by 80%” | 观察法与随机实验问的不是同一个问题，不能相抵 |
-| 管理者与产品应留出学习空间 | 作者主张 | Conclusion “Managers should think intentionally…” | 属建议，不是本实验验证的结果 |
-| 样本小，且只测任务后不久的理解 | 作者陈述（局限） | Conclusion “Our sample was relatively small…” | 长期技能是否同样受损，本文明确未回答 |
+| 关键摘要 | 性质 | 原文依据 |
+|---|---|---|
+| AI 组测验低 17%，约近两个字母等级 | 作者陈述 | 开头结论段 “17% lower”；Results “nearly two letter grades” |
+| AI 组 50%，手写组 67%，Cohen's d=0.738，p=0.01 | 作者陈述 | Results “averaged 50%… compared to 67%” |
+| 速度快约 2 分钟，差异不显著 | 作者陈述 | Results；图注 “p = 0.391”；“about 23 minutes…versus about 25” |
+| 调试题差距最大 | 作者陈述 | Results “largest gap in scores… debugging questions” |
+| 六种使用模式对应不同掌握程度 | 作者陈述（定性观察） | “Qualitative analysis: AI interaction modes” |
+| 各组人数合计 24 人 | 作者陈述 | 六种模式的 n 值（4/4/4/2/3/7） |
+| 有人花 11 分钟、最多 15 次提问 | 作者陈述（观察） | “Several took up to 11 minutes (30% of the total time allotted)” |
+| 早期观察研究里 AI 可提速 80% | 作者引述自家前作 | Conclusion “reduce the time… by 80%” |
+| 管理者与产品应留出学习空间 | 作者主张 | Conclusion “Managers should think intentionally…” |
+| 样本小，且只测任务后不久的理解 | 作者陈述（局限） | Conclusion “Our sample was relatively small…” |
 
 ## 标签与相关问题
 
