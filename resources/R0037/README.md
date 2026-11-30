@@ -6,7 +6,7 @@
 - 原链接：https://www.youtube.com/watch?v=O_zcc6Xl12g
 - 发布来源：[YouTube / AI Engineer（S0031）](../../sources/S0031.md)
 - 作者：[Lauren Tan（A0003）](../../authors/A0003.md)
-- 作者背景：[A0003](../../authors/A0003.md) 的 @poteto / pstack 档案；依据见下方“作者判断”
+- 作者背景：[A0003](../../authors/A0003.md) 的 @poteto / pstack 档案；
 - 平台：YouTube
 - 形式：视频 / 带时间戳的演讲转录稿（约 17 分钟）
 - 原文发布日期：2026-11-14
@@ -25,8 +25,6 @@
 - 未下载视频、未核对画面；本库没有字幕文件，正文是转录文本，时间戳来自转录本身。
 - 转录由语音识别生成，专名有明显错误与混用（例如公司/产品名出现 “Grokbot”“Graph Bot”“Grabot”“Growth Bot”，演讲者自称 “Potato”）；本库不据转录改写专名，引用时以原词与时间戳为准。
 - 正文没有视频描述或章节标记，所有定位依赖时间戳。
-
-**作者判断**：视频标题写 “Lauren Tan, SpaceXSI”；演讲者在 [0:16]–[0:21] 自述 “my name is Potato. I work on Grokbot at SpaceX SI”，在 [13:02]–[13:07] 说 “my plugin P stack, potato stack”，在 [17:09] 说 “My name is Potato, also known as Lauren”。库内 [A0003](../../authors/A0003.md) 已记录 Lauren Tan 与 @poteto、pstack 的关联。据此把作者记为 Lauren Tan；`SpaceX SI` 的具体组织、职务与“Potato”是否为正式昵称均未独立核验。
 
 ## 一句话说明
 
