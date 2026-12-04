@@ -9,7 +9,7 @@
 | [X / lauren（@poteto，S0004）](S0004.md) | X | 4 条 | pstack README 链接 @poteto，清单署名 Lauren Tan；LinkedIn 与职级未核验 |
 | [千问AI平台（S0005）](S0005.md) | 微信公众号 | 5 篇 | 正文署名森叶、悟壳、楚翎、程知微、涅羽、乔羽、青忻与达一；未远程核验 |
 | [vikingz.me 博客（S0006）](S0006.md) | 独立网站 | 1 篇 | 作者与站点名称待确认 |
-| [腾讯技术工程（S0007）](S0007.md) | 微信公众号 | 3 篇 | 正文页头与署名确认，未远程核验 |
+| [腾讯技术工程（S0007）](S0007.md) | 微信公众号 | 5 篇 | 正文页头与署名确认，未远程核验 |
 | [Claude / Resources Articles（S0008）](S0008.md) | 独立网站 | 2 篇 | 剪藏署名 Louis Claxton 与用户核验的 William Hu，均未远程核验 |
 | [Kiro Blog（S0009）](S0009.md) | 独立网站 | 1 篇 | 用户提供三位作者栏与 GitHub 映射；未远程核验 |
 | [GitHub / kirodotdev（S0010）](S0010.md) | GitHub | 1 个仓库 | 仓库 API 确认为组织，2026-11-15 |
