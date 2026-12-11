@@ -45,3 +45,4 @@
 | R0037 | [All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI](R0037/README.md) | 如何信任 Agent：先把约束沉进代码与验证，再自动合并；团队自述 11,000 PRs、0.5% revert。 | [YouTube / AI Engineer](../sources/S0031.md) / YouTube | 视频 / 带时间戳的演讲转录稿（约 17 分钟） | 已有转录与 AI 摘要 | 未记录 | 2026-11-14 |
 | R0038 | [基于 LLM Wiki、OKF 与 Git 的Agent知识库：淘宝直播互动团队的AI Coding实践](R0038/README.md) | 按域、场景、共享知识把业务知识写进 Git，Agent 逐层读取并回源核验；内部测评得分为团队自述。 | [千问AI平台](../sources/S0005.md) / 微信公众号 | 文章 / 知识工程实践 | 已有正文与 AI 摘要 | 未记录 | 2026-11-30 |
 | R0039 | [让AI 24小时维护自己的代码仓库：腾讯LoopForge实战指南](R0039/README.md) | 10 步搭起沙箱、带脚本门禁的 SOP 与五个定时任务，护栏写在 Prompt 里；项目方教程。 | [腾讯技术工程](../sources/S0007.md) / 微信公众号 | 文章 / 工程实践教程 | 已有正文与 AI 摘要 | 未记录 | 2026-11-30 |
+| R0051 | [微信业务是如何训练大模型的？一文读懂 GCore 训练框架](R0051/README.md) | 链接已收录，正文待提供，摘要尚未整理。 | [腾讯技术工程](../sources/S0007.md) / 微信公众号 | 文章 | 链接已收录，正文待提供 | 未记录 | 2026-12-11 |
