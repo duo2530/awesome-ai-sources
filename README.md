@@ -9,9 +9,9 @@
 | Felix Rieseberg 的个人博客 | 独立网站 | 1 篇 | [来源记录](sources/S0002.md) · [作者简介](authors/A0001.md) |
 |  @uudonX | X | 1 条 | [来源记录](sources/S0003.md) · [作者简介](authors/A0002.md) |
 | lauren（@poteto） | X | 4 条 | [来源记录](sources/S0004.md) · [作者简介](authors/A0003.md) |
-| 千问AI平台 | 微信公众号 | 5 篇 | [来源记录](sources/S0005.md) |
+| 千问AI平台 | 微信公众号 | 6 篇 | [来源记录](sources/S0005.md) |
 | vikingz.me 博客 | 独立网站 | 1 篇 | [来源记录](sources/S0006.md) |
-| 腾讯技术工程 | 微信公众号 | 3 篇 | [来源记录](sources/S0007.md) |
+| 腾讯技术工程 | 微信公众号 | 4 篇 | [来源记录](sources/S0007.md) |
 | Claude / Resources Articles | 独立网站 | 2 篇 | [来源记录](sources/S0008.md) |
 | Kiro Blog | 独立网站 | 1 篇 | [来源记录](sources/S0009.md) |
 | kirodotdev | GitHub | 1 个仓库 | [来源记录](sources/S0010.md) |
